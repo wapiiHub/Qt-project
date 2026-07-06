@@ -1,0 +1,58 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "qmake",
+            "type": "shell",
+            "command": "mkdir -p '${workspaceFolder}/build/Desktop_Qt5_12_2-Debug' && cd '${workspaceFolder}/build/Desktop_Qt5_12_2-Debug' && /opt/Qt5.12.2/5.12.2/gcc_64/bin/qmake '${workspaceFolder}/qt-plugin-demo.pro' CONFIG+=debug",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "make",
+            "type": "shell",
+            "command": "make",
+            "args": [
+                "-j4"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/build/Desktop_Qt5_12_2-Debug"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "dependsOn": [
+                "qmake"
+            ]
+        },
+        {
+            "label": "Build - Desktop Debug",
+            "dependsOn": [
+                "make"
+            ],
+            "dependsOrder": "sequence",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Clean",
+            "type": "shell",
+            "command": "rm -rf '${workspaceFolder}/build/Desktop_Qt5_12_2-Debug' '${workspaceFolder}/bin'",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        }
+    ]
+}

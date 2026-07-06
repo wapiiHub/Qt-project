@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/interface",
+                "${workspaceFolder}/app",
+                "/opt/Qt5.12.2/5.12.2/gcc_64/include",
+                "/opt/Qt5.12.2/5.12.2/gcc_64/include/QtCore",
+                "/opt/Qt5.12.2/5.12.2/gcc_64/mkspecs/linux-g++"
+            ],
+            "defines": [
+                "QT_CORE_LIB"
+            ],
+            "compilerPath": "/usr/bin/g++",
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++11",
+            "intelliSenseMode": "linux-gcc-x64",
+            "compileCommands": ""
+        }
+    ],
+    "version": 4
+}
